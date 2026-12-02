@@ -129,7 +129,7 @@ If you use this code or split protocol, please cite the associated manuscript:
 ```bibtex
 @article{qvit2026,
   title   = {QViT: Distillation and Dynamic Quantization of Compact Vision Transformers for On-Device Tomato Leaf Disease Diagnosis under Leakage-Free Evaluation},
-  author  = {<insert authors>},
+  author  = {Ammar Chouchane, Mohammed El Amine Mihoubi, El Ouanas Belabbaci, Yassine Himeur, Ahmed Tibermacine, Abdelmalik Ouamane},
   journal = {Expert Systems with Applications},
   year    = {2026},
   doi     = {<insert doi>}
