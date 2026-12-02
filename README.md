@@ -8,8 +8,6 @@ It is prepared as a code-availability and reproducibility companion for peer rev
 
 - **Manuscript title:** QViT: Distillation and Dynamic Quantization of Compact Vision Transformers for On-Device Tomato Leaf Disease Diagnosis under Leakage-Free Evaluation
 - **Journal:** *Expert Systems with Applications*
-- **Submission ID:** [insert manuscript ID]
-- **Corresponding author:** [insert name and email]
 - **Keywords:** Plant Disease Classification; Vision Transformers; Knowledge Distillation; Model Quantization; Tomato Leaf Disease; Data Leakage; Transfer Learning; Edge AI
 
 ## Abstract
