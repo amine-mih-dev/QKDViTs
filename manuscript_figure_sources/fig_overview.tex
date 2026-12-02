@@ -1,0 +1,107 @@
+% Figure 2 - overview of the revised QViT pipeline (standalone TikZ; compile with pdflatex)
+\documentclass[tikz,border=2pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usetikzlibrary{positioning,fit,arrows.meta,calc,backgrounds,shapes.geometric}
+
+\definecolor{cblue}{HTML}{2A78D6}
+\definecolor{corange}{HTML}{EB6834}
+\definecolor{caqua}{HTML}{1BAF7A}
+\definecolor{cyellow}{HTML}{EDA100}
+\definecolor{cmag}{HTML}{E87BA4}
+\definecolor{cgreen}{HTML}{008300}
+\definecolor{ink}{HTML}{1F1F1E}
+\definecolor{ink2}{HTML}{5F5E58}
+\definecolor{line}{HTML}{BFBEB8}
+
+\tikzset{
+  stage/.style={draw=#1, line width=0.8pt, rounded corners=4pt, fill=#1!6, inner sep=5pt},
+  box/.style={draw=#1, line width=0.6pt, rounded corners=2.5pt, fill=#1!16, align=center, font=\footnotesize,
+              text=ink, minimum height=6.2mm, inner sep=2.5pt},
+  note/.style={align=left, font=\scriptsize, text=ink2},
+  title/.style={font=\small\bfseries, text=ink, align=center},
+  arr/.style={-{Stealth[length=2.6mm,width=1.9mm]}, line width=0.9pt, color=ink2},
+  darr/.style={arr, dashed},
+  kd/.style={-{Stealth[length=2.4mm,width=1.8mm]}, line width=0.9pt, color=corange},
+}
+
+\begin{document}
+\begin{tikzpicture}[node distance=2.2mm and 3mm]
+
+% ---------------------------------------------------------------- 1. data + audit
+\node[box=caqua, minimum width=27mm] (pv) {\textbf{PlantVillage}\\[-1pt]{\scriptsize 18,160 images, 10 classes, lab}};
+\node[box=caqua, minimum width=27mm, below=of pv] (tw) {\textbf{Taiwan}\\[-1pt]{\scriptsize 622 images, 6 classes}};
+\node[box=caqua, minimum width=27mm, below=of tw] (zp) {\textbf{ZPDD} (ours)\\[-1pt]{\scriptsize 507 images, 4 classes, field}};
+\node[box=caqua, minimum width=27mm, below=4.5mm of zp] (audit) {\textbf{Leakage audit}\\[-1pt]{\scriptsize dihedral pHash $d\le8$}\\[-2pt]{\scriptsize + capture time ($\le$30\,s)}};
+\node[box=caqua, minimum width=27mm, below=of audit] (split) {\textbf{Group-disjoint splits}\\[-1pt]{\scriptsize PV 80/10/10 by group}\\[-2pt]{\scriptsize TW official test}\\[-2pt]{\scriptsize ZPDD 3-fold group CV}};
+\draw[arr] (zp) -- (audit); \draw[arr] (audit) -- (split);
+\begin{scope}[on background layer]
+\coordinate (top) at ($(pv.center)+(0,8.2mm)$);
+\node[stage=caqua, fit=(pv)(split)(pv |- top), inner ysep=7pt, yshift=3pt] (S1) {};
+\end{scope}
+
+% ---------------------------------------------------------------- 2. teachers
+\node[box=cblue, minimum width=25mm, right=7mm of pv.east, anchor=west] (t1) {ResNet-101};
+\node[box=cblue, minimum width=25mm, below=of t1] (t2) {VGG-19};
+\node[box=cblue, minimum width=25mm, below=of t2] (t3) {AlexNet};
+\node[note, below=1.5mm of t3, text width=25mm, align=center] (tn) {ImageNet-pretrained,\\ fine-tuned with CE,\\ frozen during KD};
+\begin{scope}[on background layer]
+\node[stage=cblue, fit=(t1)(tn)(t1 |- top), inner ysep=7pt, yshift=3pt] (S2) {};
+\end{scope}
+
+% ---------------------------------------------------------------- 3. students
+\node[box=cmag, minimum width=40mm, right=7mm of t1.east, anchor=west] (s1) {\textbf{DeiT-Ti}$\dagger$ \;{\scriptsize 5.5\,M param.}};
+\node[box=cmag, minimum width=40mm, below=of s1] (s2) {\textbf{DeiT-S}$\dagger$ \;{\scriptsize 21.7\,M param.}};
+\node[note, below=1.2mm of s2, text width=40mm, align=center] (sn) {ImageNet-pretrained DeiT with\\ class + distillation token ($\dagger$)};
+\node[box=cmag, minimum width=15.5mm, below=2.5mm of sn.south west, anchor=north west] (ce) {\textbf{CE}\\[-1pt]{\scriptsize labels only}};
+\node[box=corange, minimum width=15.5mm, below=2.5mm of sn.south east, anchor=north east] (kdn) {\textbf{KD}\\[-1pt]{\scriptsize $\tau{=}1$, $\alpha{=}0.4$}};
+\coordinate (kdlane) at ($(kdn.south)+(0,-3.2mm)$);
+\node[font=\scriptsize, text=corange, anchor=north east] (kdlab) at ($(kdlane)+(-2mm,-0.6mm)$) {teacher soft targets};
+\begin{scope}[on background layer]
+\node[stage=cmag, fit=(s1)(ce)(kdn)(kdlane)(kdlab)(s1 |- top), inner ysep=5pt, yshift=1pt] (S3) {};
+\end{scope}
+
+% ---------------------------------------------------------------- 4. quantization
+\node[box=cyellow, minimum width=28mm, right=7mm of s1.east, anchor=west, minimum height=15mm] (q) {\textbf{Post-training}\\ \textbf{dynamic INT8}\\[-1pt]{\scriptsize all \texttt{nn.Linear} layers}\\[-2pt]{\scriptsize weights: per-tensor, symmetric}\\[-2pt]{\scriptsize activations: at run time}};
+\node[box=cyellow, minimum width=28mm, below=of q] (q2) {FP32 and INT8 models\\[-1pt]{\scriptsize no calibration, no retraining}};
+\begin{scope}[on background layer]
+\node[stage=cyellow, fit=(q)(q2)(q |- top), inner ysep=7pt, yshift=3pt] (S4) {};
+\end{scope}
+
+% ---------------------------------------------------------------- 5. evaluation
+\node[box=cgreen, minimum width=30mm, right=7mm of q.east, anchor=west] (e1) {\textbf{Accuracy}\\[-1pt]{\scriptsize Acc, macro-F1, ECE}\\[-2pt]{\scriptsize 3 seeds, class head}};
+\node[box=cgreen, minimum width=30mm, below=of e1] (e2) {\textbf{Paired tests}\\[-1pt]{\scriptsize McNemar exact (per seed)}\\[-2pt]{\scriptsize bootstrap CI of $\Delta$F1}};
+\node[box=cgreen, minimum width=30mm, below=of e2] (e3) {\textbf{Deployment cost}\\[-1pt]{\scriptsize size, MACs, CPU latency}\\[-2pt]{\scriptsize (1 and 4 threads), peak RAM}};
+\begin{scope}[on background layer]
+\node[stage=cgreen, fit=(e1)(e3)(e1 |- top), inner ysep=7pt, yshift=3pt] (S5) {};
+\end{scope}
+
+% ---------------------------------------------------------------- stage titles
+\foreach \s/\t in {S1/{1\; Data \& audit}, S2/{2\; CNN teachers}, S3/{3\; Students}, S4/{4\; Quantization}, S5/{5\; Evaluation}}{
+  \node[title, anchor=south] at (\s.north) {\t};
+}
+
+% ---------------------------------------------------------------- baselines and ablation (bottom band)
+\node[box=ink2, fill=ink2!8, draw=ink2, minimum width=77mm, anchor=north west, text width=75mm, align=left]
+  (bl) at ($(S2.south west)+(0,-6mm)$)
+  {\textbf{Pretrained compact baselines} (CE, same protocol): \mbox{DeiT-Ti}, \mbox{DeiT-S}, \mbox{TinyViT-5M}, \mbox{MobileViT-XS}, \mbox{MobileNetV3-L}, \mbox{EfficientNet-Lite0}, \mbox{ShuffleNetV2}};
+\node[box=ink2, fill=white, draw=ink2, dashed, minimum width=77mm, below=1.8mm of bl, text width=75mm, align=left]
+  (ab) {\textbf{Ablation:} ViT \mbox{S2\_Small} of the previous version, trained from scratch (CE and KD)};
+
+% ---------------------------------------------------------------- arrows
+\coordinate (dataout) at ($(S1.east)+(0,0)$);
+\draw[arr] (S1.east |- t2) -- (S2.west |- t2);
+\draw[arr] (S2.east |- s1) -- (S3.west |- s1);
+\draw[kd] (S2.east |- kdlane) -- (kdlane -| kdn.south) -- (kdn.south);
+\draw[arr] (S1.east |- bl.west) -- (bl.west);
+\draw[arr] ($(S1.south east)+(-6mm,0)$) |- (ab.west);
+\draw[arr] (S3.east |- q) -- (q.west);
+\draw[arr] (bl.east) -| ($(S4.south)+(-5mm,0)$);
+\draw[arr] (ab.east) -| ($(S4.south)+(5mm,0)$);
+\draw[arr] (S4.east |- e2) -- (S5.west |- e2);
+\draw[arr] ($(sn.south)+(-6mm,0)$) -- (ce.north);
+\draw[arr] ($(sn.south)+(6mm,0)$) -- (kdn.north);
+\end{tikzpicture}
+\end{document}

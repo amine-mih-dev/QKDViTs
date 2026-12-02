@@ -1,0 +1,623 @@
+id,split,label,class,group,relpath
+0,train,0,Bacterial spot,0,Taiwan tomato/Train/Bacterial spot/Bs10.JPG
+1,val,0,Bacterial spot,1,Taiwan tomato/Train/Bacterial spot/Bs100.JPG
+2,train,0,Bacterial spot,2,Taiwan tomato/Train/Bacterial spot/Bs101.JPG
+3,train,0,Bacterial spot,3,Taiwan tomato/Train/Bacterial spot/Bs102.JPG
+4,train,0,Bacterial spot,4,Taiwan tomato/Train/Bacterial spot/Bs103.JPG
+5,train,0,Bacterial spot,5,Taiwan tomato/Train/Bacterial spot/Bs104.JPG
+6,train,0,Bacterial spot,6,Taiwan tomato/Train/Bacterial spot/Bs105.JPG
+7,train,0,Bacterial spot,7,Taiwan tomato/Train/Bacterial spot/Bs106.JPG
+8,train,0,Bacterial spot,8,Taiwan tomato/Train/Bacterial spot/Bs107.JPG
+9,train,0,Bacterial spot,9,Taiwan tomato/Train/Bacterial spot/Bs108.JPG
+10,val,0,Bacterial spot,10,Taiwan tomato/Train/Bacterial spot/Bs109.JPG
+11,train,0,Bacterial spot,11,Taiwan tomato/Train/Bacterial spot/Bs11.JPG
+12,train,0,Bacterial spot,12,Taiwan tomato/Train/Bacterial spot/Bs111.JPG
+13,val,0,Bacterial spot,13,Taiwan tomato/Train/Bacterial spot/Bs12.JPG
+14,train,0,Bacterial spot,14,Taiwan tomato/Train/Bacterial spot/Bs13.JPG
+15,train,0,Bacterial spot,15,Taiwan tomato/Train/Bacterial spot/Bs14.JPG
+16,train,0,Bacterial spot,16,Taiwan tomato/Train/Bacterial spot/Bs15.JPG
+17,train,0,Bacterial spot,17,Taiwan tomato/Train/Bacterial spot/Bs16.JPG
+18,train,0,Bacterial spot,18,Taiwan tomato/Train/Bacterial spot/Bs17.JPG
+19,train,0,Bacterial spot,19,Taiwan tomato/Train/Bacterial spot/Bs18.JPG
+20,train,0,Bacterial spot,20,Taiwan tomato/Train/Bacterial spot/Bs2.JPG
+21,train,0,Bacterial spot,21,Taiwan tomato/Train/Bacterial spot/Bs21.JPG
+22,train,0,Bacterial spot,22,Taiwan tomato/Train/Bacterial spot/Bs24.JPG
+23,train,0,Bacterial spot,23,Taiwan tomato/Train/Bacterial spot/Bs25.JPG
+24,train,0,Bacterial spot,24,Taiwan tomato/Train/Bacterial spot/Bs26.JPG
+25,train,0,Bacterial spot,25,Taiwan tomato/Train/Bacterial spot/Bs27.JPG
+26,train,0,Bacterial spot,26,Taiwan tomato/Train/Bacterial spot/Bs28.JPG
+27,train,0,Bacterial spot,27,Taiwan tomato/Train/Bacterial spot/Bs29.JPG
+28,train,0,Bacterial spot,28,Taiwan tomato/Train/Bacterial spot/Bs3.JPG
+29,val,0,Bacterial spot,29,Taiwan tomato/Train/Bacterial spot/Bs32.JPG
+30,train,0,Bacterial spot,30,Taiwan tomato/Train/Bacterial spot/Bs33.JPG
+31,train,0,Bacterial spot,31,Taiwan tomato/Train/Bacterial spot/Bs35.JPG
+32,train,0,Bacterial spot,32,Taiwan tomato/Train/Bacterial spot/Bs36.JPG
+33,val,0,Bacterial spot,33,Taiwan tomato/Train/Bacterial spot/Bs37.JPG
+34,train,0,Bacterial spot,34,Taiwan tomato/Train/Bacterial spot/Bs38.JPG
+35,train,0,Bacterial spot,35,Taiwan tomato/Train/Bacterial spot/Bs39.JPG
+36,train,0,Bacterial spot,36,Taiwan tomato/Train/Bacterial spot/Bs40.JPG
+37,train,0,Bacterial spot,37,Taiwan tomato/Train/Bacterial spot/Bs41.JPG
+38,train,0,Bacterial spot,38,Taiwan tomato/Train/Bacterial spot/Bs42.JPG
+39,train,0,Bacterial spot,39,Taiwan tomato/Train/Bacterial spot/Bs43.JPG
+40,train,0,Bacterial spot,40,Taiwan tomato/Train/Bacterial spot/Bs44.JPG
+41,train,0,Bacterial spot,41,Taiwan tomato/Train/Bacterial spot/Bs45.JPG
+42,val,0,Bacterial spot,42,Taiwan tomato/Train/Bacterial spot/Bs47.JPG
+43,train,0,Bacterial spot,43,Taiwan tomato/Train/Bacterial spot/Bs48.JPG
+44,train,0,Bacterial spot,44,Taiwan tomato/Train/Bacterial spot/Bs49.JPG
+45,train,0,Bacterial spot,45,Taiwan tomato/Train/Bacterial spot/Bs5.JPG
+46,train,0,Bacterial spot,46,Taiwan tomato/Train/Bacterial spot/Bs50.JPG
+47,val,0,Bacterial spot,47,Taiwan tomato/Train/Bacterial spot/Bs51.JPG
+48,train,0,Bacterial spot,48,Taiwan tomato/Train/Bacterial spot/Bs53.JPG
+49,train,0,Bacterial spot,49,Taiwan tomato/Train/Bacterial spot/Bs54.JPG
+50,train,0,Bacterial spot,50,Taiwan tomato/Train/Bacterial spot/Bs55.JPG
+51,val,0,Bacterial spot,51,Taiwan tomato/Train/Bacterial spot/Bs56.JPG
+52,train,0,Bacterial spot,52,Taiwan tomato/Train/Bacterial spot/Bs57.JPG
+53,train,0,Bacterial spot,53,Taiwan tomato/Train/Bacterial spot/Bs6.JPG
+54,train,0,Bacterial spot,54,Taiwan tomato/Train/Bacterial spot/Bs62.JPG
+55,val,0,Bacterial spot,55,Taiwan tomato/Train/Bacterial spot/Bs63.JPG
+56,train,0,Bacterial spot,56,Taiwan tomato/Train/Bacterial spot/Bs64.JPG
+57,train,0,Bacterial spot,57,Taiwan tomato/Train/Bacterial spot/Bs66.JPG
+58,val,0,Bacterial spot,58,Taiwan tomato/Train/Bacterial spot/Bs67.JPG
+59,val,0,Bacterial spot,59,Taiwan tomato/Train/Bacterial spot/Bs68.JPG
+60,train,0,Bacterial spot,60,Taiwan tomato/Train/Bacterial spot/Bs69.JPG
+61,train,0,Bacterial spot,61,Taiwan tomato/Train/Bacterial spot/Bs7.JPG
+62,train,0,Bacterial spot,62,Taiwan tomato/Train/Bacterial spot/Bs70.JPG
+63,train,0,Bacterial spot,63,Taiwan tomato/Train/Bacterial spot/Bs71.JPG
+64,train,0,Bacterial spot,64,Taiwan tomato/Train/Bacterial spot/Bs72.JPG
+65,train,0,Bacterial spot,65,Taiwan tomato/Train/Bacterial spot/Bs73.JPG
+66,train,0,Bacterial spot,66,Taiwan tomato/Train/Bacterial spot/Bs75.JPG
+67,train,0,Bacterial spot,67,Taiwan tomato/Train/Bacterial spot/Bs76.JPG
+68,train,0,Bacterial spot,68,Taiwan tomato/Train/Bacterial spot/Bs77.JPG
+69,train,0,Bacterial spot,69,Taiwan tomato/Train/Bacterial spot/Bs78.JPG
+70,train,0,Bacterial spot,70,Taiwan tomato/Train/Bacterial spot/Bs79.JPG
+71,train,0,Bacterial spot,71,Taiwan tomato/Train/Bacterial spot/Bs8.JPG
+72,val,0,Bacterial spot,72,Taiwan tomato/Train/Bacterial spot/Bs80.JPG
+73,train,0,Bacterial spot,73,Taiwan tomato/Train/Bacterial spot/Bs81.JPG
+74,train,0,Bacterial spot,74,Taiwan tomato/Train/Bacterial spot/Bs82.JPG
+75,train,0,Bacterial spot,75,Taiwan tomato/Train/Bacterial spot/Bs83.JPG
+76,train,0,Bacterial spot,76,Taiwan tomato/Train/Bacterial spot/Bs84.JPG
+77,val,0,Bacterial spot,77,Taiwan tomato/Train/Bacterial spot/Bs85.JPG
+78,train,0,Bacterial spot,78,Taiwan tomato/Train/Bacterial spot/Bs87.JPG
+79,train,0,Bacterial spot,79,Taiwan tomato/Train/Bacterial spot/Bs9.JPG
+80,train,0,Bacterial spot,80,Taiwan tomato/Train/Bacterial spot/Bs90.JPG
+81,train,0,Bacterial spot,81,Taiwan tomato/Train/Bacterial spot/Bs91.JPG
+82,train,0,Bacterial spot,82,Taiwan tomato/Train/Bacterial spot/Bs93.JPG
+83,train,0,Bacterial spot,83,Taiwan tomato/Train/Bacterial spot/Bs94.JPG
+84,train,0,Bacterial spot,84,Taiwan tomato/Train/Bacterial spot/Bs95.JPG
+85,train,0,Bacterial spot,85,Taiwan tomato/Train/Bacterial spot/Bs96.JPG
+86,train,0,Bacterial spot,86,Taiwan tomato/Train/Bacterial spot/Bs97.JPG
+87,train,0,Bacterial spot,87,Taiwan tomato/Train/Bacterial spot/Bs99.JPG
+88,train,1,Black mold,88,Taiwan tomato/Train/Black mold/Blm1.jpg
+89,train,1,Black mold,89,Taiwan tomato/Train/Black mold/Blm10.jpg
+90,train,1,Black mold,90,Taiwan tomato/Train/Black mold/Blm11.jpg
+91,train,1,Black mold,91,Taiwan tomato/Train/Black mold/Blm12.jpg
+92,train,1,Black mold,92,Taiwan tomato/Train/Black mold/Blm13.JPG
+93,train,1,Black mold,93,Taiwan tomato/Train/Black mold/Blm17.jpg
+94,val,1,Black mold,94,Taiwan tomato/Train/Black mold/Blm18.jpg
+95,train,1,Black mold,95,Taiwan tomato/Train/Black mold/Blm19.jpg
+96,train,1,Black mold,96,Taiwan tomato/Train/Black mold/Blm2.jpg
+97,train,1,Black mold,97,Taiwan tomato/Train/Black mold/Blm21.jpg
+98,train,1,Black mold,98,Taiwan tomato/Train/Black mold/Blm22.jpg
+99,train,1,Black mold,99,Taiwan tomato/Train/Black mold/Blm24.jpg
+100,val,1,Black mold,100,Taiwan tomato/Train/Black mold/Blm25.jpg
+101,train,1,Black mold,101,Taiwan tomato/Train/Black mold/Blm26.jpg
+102,train,1,Black mold,102,Taiwan tomato/Train/Black mold/Blm27.jpg
+103,train,1,Black mold,103,Taiwan tomato/Train/Black mold/Blm28.jpg
+104,train,1,Black mold,104,Taiwan tomato/Train/Black mold/Blm29.jpg
+105,train,1,Black mold,105,Taiwan tomato/Train/Black mold/Blm3.jpg
+106,train,1,Black mold,106,Taiwan tomato/Train/Black mold/Blm31.JPG
+107,train,1,Black mold,107,Taiwan tomato/Train/Black mold/Blm32.JPG
+108,train,1,Black mold,108,Taiwan tomato/Train/Black mold/Blm33.JPG
+109,train,1,Black mold,109,Taiwan tomato/Train/Black mold/Blm34.JPG
+110,train,1,Black mold,110,Taiwan tomato/Train/Black mold/Blm35.JPG
+111,val,1,Black mold,111,Taiwan tomato/Train/Black mold/Blm36.JPG
+112,train,1,Black mold,112,Taiwan tomato/Train/Black mold/Blm37.JPG
+113,train,1,Black mold,113,Taiwan tomato/Train/Black mold/Blm38.JPG
+114,train,1,Black mold,114,Taiwan tomato/Train/Black mold/Blm40.JPG
+115,train,1,Black mold,115,Taiwan tomato/Train/Black mold/Blm41.JPG
+116,train,1,Black mold,116,Taiwan tomato/Train/Black mold/Blm42.JPG
+117,train,1,Black mold,117,Taiwan tomato/Train/Black mold/Blm44.JPG
+118,train,1,Black mold,118,Taiwan tomato/Train/Black mold/Blm45.JPG
+119,train,1,Black mold,119,Taiwan tomato/Train/Black mold/Blm46.JPG
+120,train,1,Black mold,120,Taiwan tomato/Train/Black mold/Blm47.JPG
+121,train,1,Black mold,121,Taiwan tomato/Train/Black mold/Blm48.JPG
+122,train,1,Black mold,122,Taiwan tomato/Train/Black mold/Blm49.JPG
+123,train,1,Black mold,123,Taiwan tomato/Train/Black mold/Blm5.jpg
+124,train,1,Black mold,124,Taiwan tomato/Train/Black mold/Blm50.JPG
+125,train,1,Black mold,125,Taiwan tomato/Train/Black mold/Blm51.JPG
+126,train,1,Black mold,126,Taiwan tomato/Train/Black mold/Blm52.JPG
+127,train,1,Black mold,127,Taiwan tomato/Train/Black mold/Blm53.JPG
+128,val,1,Black mold,128,Taiwan tomato/Train/Black mold/Blm55.JPG
+129,train,1,Black mold,129,Taiwan tomato/Train/Black mold/Blm56.JPG
+130,train,1,Black mold,130,Taiwan tomato/Train/Black mold/Blm57.JPG
+131,train,1,Black mold,131,Taiwan tomato/Train/Black mold/Blm59.JPG
+132,train,1,Black mold,132,Taiwan tomato/Train/Black mold/Blm6.jpg
+133,val,1,Black mold,133,Taiwan tomato/Train/Black mold/Blm60.JPG
+134,train,1,Black mold,134,Taiwan tomato/Train/Black mold/Blm61.JPG
+135,val,1,Black mold,135,Taiwan tomato/Train/Black mold/Blm63.JPG
+136,train,1,Black mold,136,Taiwan tomato/Train/Black mold/Blm64.JPG
+137,train,1,Black mold,137,Taiwan tomato/Train/Black mold/Blm65.JPG
+138,train,1,Black mold,138,Taiwan tomato/Train/Black mold/Blm7.jpg
+139,train,1,Black mold,139,Taiwan tomato/Train/Black mold/Blm8.jpg
+140,val,1,Black mold,140,Taiwan tomato/Train/Black mold/Blm9.jpg
+141,train,2,Gray spot,141,Taiwan tomato/Train/Gray spot/Gls1.jpg
+142,train,2,Gray spot,142,Taiwan tomato/Train/Gray spot/Gls11.jpg
+143,train,2,Gray spot,143,Taiwan tomato/Train/Gray spot/Gls12.jpg
+144,train,2,Gray spot,144,Taiwan tomato/Train/Gray spot/Gls15.JPG
+145,val,2,Gray spot,145,Taiwan tomato/Train/Gray spot/Gls16.JPG
+146,train,2,Gray spot,146,Taiwan tomato/Train/Gray spot/Gls17.jpg
+147,train,2,Gray spot,147,Taiwan tomato/Train/Gray spot/Gls18.jpg
+148,train,2,Gray spot,148,Taiwan tomato/Train/Gray spot/Gls19.jpg
+149,val,2,Gray spot,149,Taiwan tomato/Train/Gray spot/Gls2.JPG
+150,train,2,Gray spot,150,Taiwan tomato/Train/Gray spot/Gls20.jpg
+151,train,2,Gray spot,151,Taiwan tomato/Train/Gray spot/Gls21.jpg
+152,train,2,Gray spot,152,Taiwan tomato/Train/Gray spot/Gls22.jpg
+153,train,2,Gray spot,153,Taiwan tomato/Train/Gray spot/Gls23.jpg
+154,val,2,Gray spot,154,Taiwan tomato/Train/Gray spot/Gls24.jpg
+155,train,2,Gray spot,155,Taiwan tomato/Train/Gray spot/Gls25.jpg
+156,train,2,Gray spot,156,Taiwan tomato/Train/Gray spot/Gls27.jpg
+157,train,2,Gray spot,157,Taiwan tomato/Train/Gray spot/Gls28.JPG
+158,train,2,Gray spot,158,Taiwan tomato/Train/Gray spot/Gls3.jpg
+159,train,2,Gray spot,159,Taiwan tomato/Train/Gray spot/Gls32.jpg
+160,train,2,Gray spot,160,Taiwan tomato/Train/Gray spot/Gls33.jpg
+161,train,2,Gray spot,161,Taiwan tomato/Train/Gray spot/Gls35.jpg
+162,train,2,Gray spot,162,Taiwan tomato/Train/Gray spot/Gls36.jpg
+163,train,2,Gray spot,163,Taiwan tomato/Train/Gray spot/Gls37.jpg
+164,train,2,Gray spot,164,Taiwan tomato/Train/Gray spot/Gls38.jpg
+165,train,2,Gray spot,165,Taiwan tomato/Train/Gray spot/Gls39.jpg
+166,train,2,Gray spot,166,Taiwan tomato/Train/Gray spot/Gls40.jpg
+167,train,2,Gray spot,167,Taiwan tomato/Train/Gray spot/Gls42.jpg
+168,train,2,Gray spot,168,Taiwan tomato/Train/Gray spot/Gls43.jpg
+169,train,2,Gray spot,169,Taiwan tomato/Train/Gray spot/Gls44.jpg
+170,train,2,Gray spot,170,Taiwan tomato/Train/Gray spot/Gls45.jpg
+171,val,2,Gray spot,171,Taiwan tomato/Train/Gray spot/Gls46.jpg
+172,train,2,Gray spot,172,Taiwan tomato/Train/Gray spot/Gls47.jpg
+173,val,2,Gray spot,173,Taiwan tomato/Train/Gray spot/Gls49.JPG
+174,train,2,Gray spot,174,Taiwan tomato/Train/Gray spot/Gls5.JPG
+175,train,2,Gray spot,175,Taiwan tomato/Train/Gray spot/Gls50.JPG
+176,train,2,Gray spot,176,Taiwan tomato/Train/Gray spot/Gls51.JPG
+177,train,2,Gray spot,177,Taiwan tomato/Train/Gray spot/Gls52.JPG
+178,train,2,Gray spot,178,Taiwan tomato/Train/Gray spot/Gls53.JPG
+179,train,2,Gray spot,179,Taiwan tomato/Train/Gray spot/Gls54.JPG
+180,train,2,Gray spot,180,Taiwan tomato/Train/Gray spot/Gls56.JPG
+181,train,2,Gray spot,181,Taiwan tomato/Train/Gray spot/Gls58.JPG
+182,train,2,Gray spot,182,Taiwan tomato/Train/Gray spot/Gls59.JPG
+183,train,2,Gray spot,183,Taiwan tomato/Train/Gray spot/Gls6.jpg
+184,train,2,Gray spot,184,Taiwan tomato/Train/Gray spot/Gls60.JPG
+185,train,2,Gray spot,185,Taiwan tomato/Train/Gray spot/Gls61.JPG
+186,train,2,Gray spot,186,Taiwan tomato/Train/Gray spot/Gls62.JPG
+187,train,2,Gray spot,187,Taiwan tomato/Train/Gray spot/Gls63.JPG
+188,val,2,Gray spot,188,Taiwan tomato/Train/Gray spot/Gls65.JPG
+189,train,2,Gray spot,189,Taiwan tomato/Train/Gray spot/Gls66.JPG
+190,train,2,Gray spot,190,Taiwan tomato/Train/Gray spot/Gls68.JPG
+191,train,2,Gray spot,191,Taiwan tomato/Train/Gray spot/Gls69.JPG
+192,train,2,Gray spot,192,Taiwan tomato/Train/Gray spot/Gls7.jpg
+193,train,2,Gray spot,193,Taiwan tomato/Train/Gray spot/Gls70.jpg
+194,train,2,Gray spot,194,Taiwan tomato/Train/Gray spot/Gls71.jpg
+195,train,2,Gray spot,195,Taiwan tomato/Train/Gray spot/Gls72.jpg
+196,train,2,Gray spot,196,Taiwan tomato/Train/Gray spot/Gls73.jpg
+197,val,2,Gray spot,197,Taiwan tomato/Train/Gray spot/Gls74.jpg
+198,train,2,Gray spot,198,Taiwan tomato/Train/Gray spot/Gls75.jpg
+199,train,2,Gray spot,199,Taiwan tomato/Train/Gray spot/Gls76.JPG
+200,train,2,Gray spot,200,Taiwan tomato/Train/Gray spot/Gls77.JPG
+201,train,2,Gray spot,201,Taiwan tomato/Train/Gray spot/Gls78.JPG
+202,train,2,Gray spot,202,Taiwan tomato/Train/Gray spot/Gls79.JPG
+203,val,2,Gray spot,203,Taiwan tomato/Train/Gray spot/Gls8.jpg
+204,train,2,Gray spot,204,Taiwan tomato/Train/Gray spot/Gls80.JPG
+205,train,2,Gray spot,205,Taiwan tomato/Train/Gray spot/Gls81.JPG
+206,train,2,Gray spot,206,Taiwan tomato/Train/Gray spot/Gls82.JPG
+207,val,2,Gray spot,207,Taiwan tomato/Train/Gray spot/Gls9.jpg
+208,val,3,Late blight,208,Taiwan tomato/Train/Late blight/Lb12.JPG
+209,val,3,Late blight,209,Taiwan tomato/Train/Late blight/Lb13.JPG
+210,train,3,Late blight,210,Taiwan tomato/Train/Late blight/Lb15.JPG
+211,train,3,Late blight,211,Taiwan tomato/Train/Late blight/Lb16.JPG
+212,train,3,Late blight,212,Taiwan tomato/Train/Late blight/Lb17.JPG
+213,train,3,Late blight,213,Taiwan tomato/Train/Late blight/Lb18.JPG
+214,train,3,Late blight,214,Taiwan tomato/Train/Late blight/Lb19.JPG
+215,train,3,Late blight,215,Taiwan tomato/Train/Late blight/Lb2.JPG
+216,train,3,Late blight,216,Taiwan tomato/Train/Late blight/Lb20.JPG
+217,train,3,Late blight,217,Taiwan tomato/Train/Late blight/Lb21.JPG
+218,train,3,Late blight,218,Taiwan tomato/Train/Late blight/Lb23.JPG
+219,train,3,Late blight,219,Taiwan tomato/Train/Late blight/Lb24.JPG
+220,train,3,Late blight,220,Taiwan tomato/Train/Late blight/Lb25.JPG
+221,train,3,Late blight,221,Taiwan tomato/Train/Late blight/Lb26.JPG
+222,train,3,Late blight,222,Taiwan tomato/Train/Late blight/Lb28.JPG
+223,train,3,Late blight,223,Taiwan tomato/Train/Late blight/Lb29.JPG
+224,train,3,Late blight,224,Taiwan tomato/Train/Late blight/Lb3.JPG
+225,train,3,Late blight,225,Taiwan tomato/Train/Late blight/Lb30.JPG
+226,train,3,Late blight,226,Taiwan tomato/Train/Late blight/Lb31.JPG
+227,train,3,Late blight,227,Taiwan tomato/Train/Late blight/Lb36.JPG
+228,train,3,Late blight,228,Taiwan tomato/Train/Late blight/Lb37.JPG
+229,train,3,Late blight,229,Taiwan tomato/Train/Late blight/Lb38.JPG
+230,train,3,Late blight,230,Taiwan tomato/Train/Late blight/Lb39.JPG
+231,train,3,Late blight,231,Taiwan tomato/Train/Late blight/Lb40.JPG
+232,train,3,Late blight,232,Taiwan tomato/Train/Late blight/Lb41.JPG
+233,train,3,Late blight,233,Taiwan tomato/Train/Late blight/Lb42.JPG
+234,val,3,Late blight,234,Taiwan tomato/Train/Late blight/Lb43.JPG
+235,train,3,Late blight,235,Taiwan tomato/Train/Late blight/Lb44.JPG
+236,train,3,Late blight,236,Taiwan tomato/Train/Late blight/Lb45.JPG
+237,train,3,Late blight,237,Taiwan tomato/Train/Late blight/Lb46.JPG
+238,train,3,Late blight,238,Taiwan tomato/Train/Late blight/Lb47.JPG
+239,train,3,Late blight,239,Taiwan tomato/Train/Late blight/Lb49.JPG
+240,train,3,Late blight,240,Taiwan tomato/Train/Late blight/Lb5.JPG
+241,val,3,Late blight,241,Taiwan tomato/Train/Late blight/Lb50.JPG
+242,val,3,Late blight,242,Taiwan tomato/Train/Late blight/Lb52.JPG
+243,train,3,Late blight,243,Taiwan tomato/Train/Late blight/Lb53.JPG
+244,train,3,Late blight,244,Taiwan tomato/Train/Late blight/Lb54.JPG
+245,train,3,Late blight,245,Taiwan tomato/Train/Late blight/Lb55.JPG
+246,train,3,Late blight,246,Taiwan tomato/Train/Late blight/Lb57.JPG
+247,train,3,Late blight,247,Taiwan tomato/Train/Late blight/Lb58.JPG
+248,train,3,Late blight,248,Taiwan tomato/Train/Late blight/Lb59.JPG
+249,train,3,Late blight,249,Taiwan tomato/Train/Late blight/Lb6.JPG
+250,val,3,Late blight,250,Taiwan tomato/Train/Late blight/Lb60.JPG
+251,train,3,Late blight,251,Taiwan tomato/Train/Late blight/Lb61.JPG
+252,train,3,Late blight,252,Taiwan tomato/Train/Late blight/Lb62.JPG
+253,train,3,Late blight,253,Taiwan tomato/Train/Late blight/Lb63.JPG
+254,train,3,Late blight,254,Taiwan tomato/Train/Late blight/Lb64.JPG
+255,train,3,Late blight,255,Taiwan tomato/Train/Late blight/Lb65.JPG
+256,train,3,Late blight,256,Taiwan tomato/Train/Late blight/Lb66.JPG
+257,val,3,Late blight,257,Taiwan tomato/Train/Late blight/Lb67.JPG
+258,train,3,Late blight,258,Taiwan tomato/Train/Late blight/Lb68.JPG
+259,train,3,Late blight,259,Taiwan tomato/Train/Late blight/Lb69.JPG
+260,train,3,Late blight,260,Taiwan tomato/Train/Late blight/Lb7.JPG
+261,train,3,Late blight,261,Taiwan tomato/Train/Late blight/Lb70.JPG
+262,train,3,Late blight,262,Taiwan tomato/Train/Late blight/Lb71.JPG
+263,val,3,Late blight,263,Taiwan tomato/Train/Late blight/Lb72.JPG
+264,train,3,Late blight,264,Taiwan tomato/Train/Late blight/Lb73.JPG
+265,train,3,Late blight,265,Taiwan tomato/Train/Late blight/Lb76.JPG
+266,train,3,Late blight,266,Taiwan tomato/Train/Late blight/Lb77.JPG
+267,train,3,Late blight,267,Taiwan tomato/Train/Late blight/Lb79.JPG
+268,train,3,Late blight,268,Taiwan tomato/Train/Late blight/Lb8.JPG
+269,val,3,Late blight,269,Taiwan tomato/Train/Late blight/Lb80.JPG
+270,train,3,Late blight,270,Taiwan tomato/Train/Late blight/Lb81.JPG
+271,train,3,Late blight,271,Taiwan tomato/Train/Late blight/Lb82.JPG
+272,train,3,Late blight,272,Taiwan tomato/Train/Late blight/Lb84.JPG
+273,train,3,Late blight,273,Taiwan tomato/Train/Late blight/Lb85.JPG
+274,train,3,Late blight,274,Taiwan tomato/Train/Late blight/Lb86.JPG
+275,train,3,Late blight,275,Taiwan tomato/Train/Late blight/Lb87.JPG
+276,train,3,Late blight,276,Taiwan tomato/Train/Late blight/Lb88.JPG
+277,train,3,Late blight,277,Taiwan tomato/Train/Late blight/Lb89.JPG
+278,train,3,Late blight,278,Taiwan tomato/Train/Late blight/Lb9.JPG
+279,train,3,Late blight,279,Taiwan tomato/Train/Late blight/Lb90.JPG
+280,train,3,Late blight,280,Taiwan tomato/Train/Late blight/Lb91.JPG
+281,train,3,Late blight,281,Taiwan tomato/Train/Late blight/Lb92.JPG
+282,val,3,Late blight,282,Taiwan tomato/Train/Late blight/Lb94.JPG
+283,train,3,Late blight,283,Taiwan tomato/Train/Late blight/Lb95.JPG
+284,val,3,Late blight,284,Taiwan tomato/Train/Late blight/Lb96.JPG
+285,train,3,Late blight,285,Taiwan tomato/Train/Late blight/Lb97.JPG
+286,train,4,health,286,Taiwan tomato/Train/health/h1.jpg
+287,val,4,health,287,Taiwan tomato/Train/health/h10.jpg
+288,train,4,health,288,Taiwan tomato/Train/health/h100.jpg
+289,val,4,health,289,Taiwan tomato/Train/health/h101.jpg
+290,train,4,health,290,Taiwan tomato/Train/health/h102.jpg
+291,train,4,health,291,Taiwan tomato/Train/health/h103.jpg
+292,train,4,health,292,Taiwan tomato/Train/health/h104.jpg
+293,train,4,health,293,Taiwan tomato/Train/health/h105.jpg
+294,train,4,health,294,Taiwan tomato/Train/health/h106.jpg
+295,train,4,health,295,Taiwan tomato/Train/health/h11.jpg
+296,val,4,health,296,Taiwan tomato/Train/health/h12.jpg
+297,val,4,health,296,Taiwan tomato/Train/health/h13.jpg
+298,train,4,health,297,Taiwan tomato/Train/health/h14.jpg
+299,val,4,health,298,Taiwan tomato/Train/health/h15.jpg
+300,train,4,health,299,Taiwan tomato/Train/health/h16.jpg
+301,train,4,health,300,Taiwan tomato/Train/health/h17.jpg
+302,train,4,health,301,Taiwan tomato/Train/health/h18.jpg
+303,train,4,health,302,Taiwan tomato/Train/health/h2.jpg
+304,train,4,health,303,Taiwan tomato/Train/health/h20.jpg
+305,train,4,health,304,Taiwan tomato/Train/health/h21.jpg
+306,train,4,health,305,Taiwan tomato/Train/health/h22.jpg
+307,train,4,health,305,Taiwan tomato/Train/health/h23.jpg
+308,train,4,health,306,Taiwan tomato/Train/health/h24.jpg
+309,val,4,health,307,Taiwan tomato/Train/health/h25.jpg
+310,train,4,health,308,Taiwan tomato/Train/health/h26.jpg
+311,train,4,health,309,Taiwan tomato/Train/health/h30.jpg
+312,train,4,health,310,Taiwan tomato/Train/health/h31.jpg
+313,train,4,health,311,Taiwan tomato/Train/health/h32.jpg
+314,train,4,health,312,Taiwan tomato/Train/health/h33.jpg
+315,train,4,health,313,Taiwan tomato/Train/health/h34.jpg
+316,train,4,health,314,Taiwan tomato/Train/health/h35.jpg
+317,train,4,health,315,Taiwan tomato/Train/health/h36.jpg
+318,train,4,health,316,Taiwan tomato/Train/health/h38.jpg
+319,train,4,health,317,Taiwan tomato/Train/health/h39.jpg
+320,train,4,health,318,Taiwan tomato/Train/health/h4.jpg
+321,train,4,health,319,Taiwan tomato/Train/health/h40.jpg
+322,train,4,health,320,Taiwan tomato/Train/health/h41.jpg
+323,train,4,health,321,Taiwan tomato/Train/health/h42.jpg
+324,train,4,health,322,Taiwan tomato/Train/health/h43.jpg
+325,train,4,health,323,Taiwan tomato/Train/health/h45.jpg
+326,val,4,health,324,Taiwan tomato/Train/health/h46.jpg
+327,val,4,health,325,Taiwan tomato/Train/health/h47.jpg
+328,train,4,health,326,Taiwan tomato/Train/health/h48.jpg
+329,train,4,health,327,Taiwan tomato/Train/health/h5.jpg
+330,train,4,health,328,Taiwan tomato/Train/health/h50.jpg
+331,train,4,health,329,Taiwan tomato/Train/health/h51.jpg
+332,train,4,health,330,Taiwan tomato/Train/health/h55.jpg
+333,val,4,health,331,Taiwan tomato/Train/health/h56.jpg
+334,train,4,health,332,Taiwan tomato/Train/health/h57.jpg
+335,train,4,health,333,Taiwan tomato/Train/health/h58.jpg
+336,train,4,health,334,Taiwan tomato/Train/health/h6.jpg
+337,val,4,health,335,Taiwan tomato/Train/health/h60.jpg
+338,train,4,health,336,Taiwan tomato/Train/health/h61.jpg
+339,train,4,health,337,Taiwan tomato/Train/health/h62.jpg
+340,train,4,health,338,Taiwan tomato/Train/health/h63.jpg
+341,val,4,health,339,Taiwan tomato/Train/health/h64.jpg
+342,train,4,health,340,Taiwan tomato/Train/health/h65.jpg
+343,train,4,health,341,Taiwan tomato/Train/health/h66.jpg
+344,train,4,health,342,Taiwan tomato/Train/health/h69.jpg
+345,train,4,health,343,Taiwan tomato/Train/health/h7.jpg
+346,train,4,health,344,Taiwan tomato/Train/health/h70.jpg
+347,train,4,health,345,Taiwan tomato/Train/health/h71.jpg
+348,train,4,health,346,Taiwan tomato/Train/health/h73.jpg
+349,train,4,health,347,Taiwan tomato/Train/health/h74.jpg
+350,train,4,health,348,Taiwan tomato/Train/health/h75.jpg
+351,train,4,health,349,Taiwan tomato/Train/health/h76.jpg
+352,train,4,health,350,Taiwan tomato/Train/health/h77.jpg
+353,train,4,health,351,Taiwan tomato/Train/health/h78.jpg
+354,val,4,health,352,Taiwan tomato/Train/health/h79.jpg
+355,train,4,health,353,Taiwan tomato/Train/health/h8.jpg
+356,train,4,health,354,Taiwan tomato/Train/health/h80.jpg
+357,train,4,health,355,Taiwan tomato/Train/health/h82.jpg
+358,train,4,health,356,Taiwan tomato/Train/health/h83.jpg
+359,train,4,health,357,Taiwan tomato/Train/health/h85.jpg
+360,train,4,health,358,Taiwan tomato/Train/health/h86.jpg
+361,train,4,health,359,Taiwan tomato/Train/health/h88.jpg
+362,train,4,health,360,Taiwan tomato/Train/health/h89.jpg
+363,train,4,health,361,Taiwan tomato/Train/health/h90.jpg
+364,train,4,health,362,Taiwan tomato/Train/health/h92.jpg
+365,train,4,health,363,Taiwan tomato/Train/health/h93.jpg
+366,train,4,health,364,Taiwan tomato/Train/health/h94.jpg
+367,train,4,health,365,Taiwan tomato/Train/health/h95.jpg
+368,train,4,health,366,Taiwan tomato/Train/health/h98.jpg
+369,train,4,health,367,Taiwan tomato/Train/health/h99.jpg
+370,val,5,powdery mildew,368,Taiwan tomato/Train/powdery mildew/pm1.jpg
+371,train,5,powdery mildew,369,Taiwan tomato/Train/powdery mildew/pm10.jpg
+372,train,5,powdery mildew,370,Taiwan tomato/Train/powdery mildew/pm101.jpg
+373,train,5,powdery mildew,371,Taiwan tomato/Train/powdery mildew/pm102.jpg
+374,train,5,powdery mildew,372,Taiwan tomato/Train/powdery mildew/pm103.jpg
+375,train,5,powdery mildew,373,Taiwan tomato/Train/powdery mildew/pm105.jpg
+376,train,5,powdery mildew,374,Taiwan tomato/Train/powdery mildew/pm106.jpg
+377,train,5,powdery mildew,375,Taiwan tomato/Train/powdery mildew/pm107.jpg
+378,train,5,powdery mildew,376,Taiwan tomato/Train/powdery mildew/pm108.jpg
+379,train,5,powdery mildew,377,Taiwan tomato/Train/powdery mildew/pm11.jpg
+380,train,5,powdery mildew,378,Taiwan tomato/Train/powdery mildew/pm110.jpg
+381,train,5,powdery mildew,379,Taiwan tomato/Train/powdery mildew/pm111.jpg
+382,train,5,powdery mildew,380,Taiwan tomato/Train/powdery mildew/pm112.jpg
+383,train,5,powdery mildew,381,Taiwan tomato/Train/powdery mildew/pm113.jpg
+384,train,5,powdery mildew,382,Taiwan tomato/Train/powdery mildew/pm114.jpg
+385,train,5,powdery mildew,383,Taiwan tomato/Train/powdery mildew/pm115.jpg
+386,train,5,powdery mildew,384,Taiwan tomato/Train/powdery mildew/pm116.jpg
+387,val,5,powdery mildew,385,Taiwan tomato/Train/powdery mildew/pm117.jpg
+388,train,5,powdery mildew,386,Taiwan tomato/Train/powdery mildew/pm119.jpg
+389,val,5,powdery mildew,387,Taiwan tomato/Train/powdery mildew/pm120.jpg
+390,train,5,powdery mildew,388,Taiwan tomato/Train/powdery mildew/pm121.jpg
+391,train,5,powdery mildew,389,Taiwan tomato/Train/powdery mildew/pm122.jpg
+392,train,5,powdery mildew,390,Taiwan tomato/Train/powdery mildew/pm123.jpg
+393,train,5,powdery mildew,391,Taiwan tomato/Train/powdery mildew/pm127.jpg
+394,train,5,powdery mildew,392,Taiwan tomato/Train/powdery mildew/pm128.jpg
+395,train,5,powdery mildew,393,Taiwan tomato/Train/powdery mildew/pm129.jpg
+396,train,5,powdery mildew,394,Taiwan tomato/Train/powdery mildew/pm13.jpg
+397,train,5,powdery mildew,395,Taiwan tomato/Train/powdery mildew/pm130.jpg
+398,val,5,powdery mildew,396,Taiwan tomato/Train/powdery mildew/pm131.jpg
+399,train,5,powdery mildew,397,Taiwan tomato/Train/powdery mildew/pm132.jpg
+400,val,5,powdery mildew,398,Taiwan tomato/Train/powdery mildew/pm133.jpg
+401,train,5,powdery mildew,399,Taiwan tomato/Train/powdery mildew/pm135.jpg
+402,train,5,powdery mildew,400,Taiwan tomato/Train/powdery mildew/pm136.jpg
+403,train,5,powdery mildew,401,Taiwan tomato/Train/powdery mildew/pm137.jpg
+404,train,5,powdery mildew,402,Taiwan tomato/Train/powdery mildew/pm138.jpg
+405,train,5,powdery mildew,403,Taiwan tomato/Train/powdery mildew/pm139.jpg
+406,train,5,powdery mildew,404,Taiwan tomato/Train/powdery mildew/pm14.JPG
+407,train,5,powdery mildew,405,Taiwan tomato/Train/powdery mildew/pm140.jpg
+408,train,5,powdery mildew,406,Taiwan tomato/Train/powdery mildew/pm141.jpg
+409,train,5,powdery mildew,407,Taiwan tomato/Train/powdery mildew/pm142.jpg
+410,train,5,powdery mildew,408,Taiwan tomato/Train/powdery mildew/pm143.jpg
+411,val,5,powdery mildew,409,Taiwan tomato/Train/powdery mildew/pm144.jpg
+412,train,5,powdery mildew,410,Taiwan tomato/Train/powdery mildew/pm145.jpg
+413,train,5,powdery mildew,411,Taiwan tomato/Train/powdery mildew/pm146.jpg
+414,train,5,powdery mildew,412,Taiwan tomato/Train/powdery mildew/pm149.jpg
+415,train,5,powdery mildew,413,Taiwan tomato/Train/powdery mildew/pm15.JPG
+416,val,5,powdery mildew,414,Taiwan tomato/Train/powdery mildew/pm151.jpg
+417,val,5,powdery mildew,415,Taiwan tomato/Train/powdery mildew/pm153.jpg
+418,train,5,powdery mildew,416,Taiwan tomato/Train/powdery mildew/pm154.jpg
+419,train,5,powdery mildew,417,Taiwan tomato/Train/powdery mildew/pm157.JPG
+420,train,5,powdery mildew,418,Taiwan tomato/Train/powdery mildew/pm16.JPG
+421,train,5,powdery mildew,419,Taiwan tomato/Train/powdery mildew/pm17.jpg
+422,val,5,powdery mildew,420,Taiwan tomato/Train/powdery mildew/pm18.JPG
+423,train,5,powdery mildew,421,Taiwan tomato/Train/powdery mildew/pm19.JPG
+424,train,5,powdery mildew,422,Taiwan tomato/Train/powdery mildew/pm2.JPG
+425,train,5,powdery mildew,423,Taiwan tomato/Train/powdery mildew/pm20.JPG
+426,train,5,powdery mildew,424,Taiwan tomato/Train/powdery mildew/pm21.JPG
+427,train,5,powdery mildew,425,Taiwan tomato/Train/powdery mildew/pm22.JPG
+428,train,5,powdery mildew,426,Taiwan tomato/Train/powdery mildew/pm23.JPG
+429,train,5,powdery mildew,427,Taiwan tomato/Train/powdery mildew/pm24.JPG
+430,train,5,powdery mildew,428,Taiwan tomato/Train/powdery mildew/pm26.jpg
+431,train,5,powdery mildew,429,Taiwan tomato/Train/powdery mildew/pm27.jpg
+432,train,5,powdery mildew,430,Taiwan tomato/Train/powdery mildew/pm28.jpg
+433,train,5,powdery mildew,431,Taiwan tomato/Train/powdery mildew/pm29.jpg
+434,train,5,powdery mildew,432,Taiwan tomato/Train/powdery mildew/pm3.JPG
+435,train,5,powdery mildew,433,Taiwan tomato/Train/powdery mildew/pm30.jpg
+436,train,5,powdery mildew,434,Taiwan tomato/Train/powdery mildew/pm31.jpg
+437,train,5,powdery mildew,435,Taiwan tomato/Train/powdery mildew/pm33.jpg
+438,train,5,powdery mildew,436,Taiwan tomato/Train/powdery mildew/pm34.JPG
+439,train,5,powdery mildew,437,Taiwan tomato/Train/powdery mildew/pm35.jpg
+440,train,5,powdery mildew,438,Taiwan tomato/Train/powdery mildew/pm36.jpg
+441,train,5,powdery mildew,439,Taiwan tomato/Train/powdery mildew/pm37.jpg
+442,train,5,powdery mildew,440,Taiwan tomato/Train/powdery mildew/pm39.jpg
+443,train,5,powdery mildew,441,Taiwan tomato/Train/powdery mildew/pm4.JPG
+444,train,5,powdery mildew,442,Taiwan tomato/Train/powdery mildew/pm40.jpg
+445,train,5,powdery mildew,443,Taiwan tomato/Train/powdery mildew/pm41.JPG
+446,val,5,powdery mildew,444,Taiwan tomato/Train/powdery mildew/pm44.jpg
+447,val,5,powdery mildew,445,Taiwan tomato/Train/powdery mildew/pm45.jpg
+448,train,5,powdery mildew,446,Taiwan tomato/Train/powdery mildew/pm46.jpg
+449,train,5,powdery mildew,447,Taiwan tomato/Train/powdery mildew/pm47.jpg
+450,train,5,powdery mildew,448,Taiwan tomato/Train/powdery mildew/pm48.jpg
+451,train,5,powdery mildew,449,Taiwan tomato/Train/powdery mildew/pm49.jpg
+452,train,5,powdery mildew,450,Taiwan tomato/Train/powdery mildew/pm5.JPG
+453,train,5,powdery mildew,451,Taiwan tomato/Train/powdery mildew/pm50.jpg
+454,train,5,powdery mildew,452,Taiwan tomato/Train/powdery mildew/pm51.jpg
+455,train,5,powdery mildew,453,Taiwan tomato/Train/powdery mildew/pm52.jpg
+456,val,5,powdery mildew,454,Taiwan tomato/Train/powdery mildew/pm53.jpg
+457,train,5,powdery mildew,455,Taiwan tomato/Train/powdery mildew/pm54.jpg
+458,train,5,powdery mildew,456,Taiwan tomato/Train/powdery mildew/pm56.JPG
+459,val,5,powdery mildew,457,Taiwan tomato/Train/powdery mildew/pm57.jpg
+460,train,5,powdery mildew,458,Taiwan tomato/Train/powdery mildew/pm58.jpg
+461,train,5,powdery mildew,459,Taiwan tomato/Train/powdery mildew/pm59.jpg
+462,train,5,powdery mildew,460,Taiwan tomato/Train/powdery mildew/pm60.JPG
+463,val,5,powdery mildew,461,Taiwan tomato/Train/powdery mildew/pm61.JPG
+464,train,5,powdery mildew,462,Taiwan tomato/Train/powdery mildew/pm62.JPG
+465,train,5,powdery mildew,463,Taiwan tomato/Train/powdery mildew/pm63.JPG
+466,train,5,powdery mildew,464,Taiwan tomato/Train/powdery mildew/pm65.JPG
+467,train,5,powdery mildew,465,Taiwan tomato/Train/powdery mildew/pm67.JPG
+468,val,5,powdery mildew,466,Taiwan tomato/Train/powdery mildew/pm68.JPG
+469,train,5,powdery mildew,467,Taiwan tomato/Train/powdery mildew/pm69.JPG
+470,train,5,powdery mildew,468,Taiwan tomato/Train/powdery mildew/pm7.jpg
+471,train,5,powdery mildew,469,Taiwan tomato/Train/powdery mildew/pm70.JPG
+472,train,5,powdery mildew,470,Taiwan tomato/Train/powdery mildew/pm71.JPG
+473,val,5,powdery mildew,471,Taiwan tomato/Train/powdery mildew/pm72.JPG
+474,train,5,powdery mildew,472,Taiwan tomato/Train/powdery mildew/pm73.JPG
+475,train,5,powdery mildew,473,Taiwan tomato/Train/powdery mildew/pm74.JPG
+476,train,5,powdery mildew,474,Taiwan tomato/Train/powdery mildew/pm76.JPG
+477,train,5,powdery mildew,475,Taiwan tomato/Train/powdery mildew/pm77.JPG
+478,train,5,powdery mildew,476,Taiwan tomato/Train/powdery mildew/pm78.JPG
+479,train,5,powdery mildew,477,Taiwan tomato/Train/powdery mildew/pm79.JPG
+480,train,5,powdery mildew,478,Taiwan tomato/Train/powdery mildew/pm81.JPG
+481,train,5,powdery mildew,479,Taiwan tomato/Train/powdery mildew/pm82.JPG
+482,val,5,powdery mildew,480,Taiwan tomato/Train/powdery mildew/pm83.JPG
+483,val,5,powdery mildew,481,Taiwan tomato/Train/powdery mildew/pm84.JPG
+484,train,5,powdery mildew,482,Taiwan tomato/Train/powdery mildew/pm85.JPG
+485,train,5,powdery mildew,483,Taiwan tomato/Train/powdery mildew/pm86.JPG
+486,train,5,powdery mildew,484,Taiwan tomato/Train/powdery mildew/pm87.JPG
+487,train,5,powdery mildew,485,Taiwan tomato/Train/powdery mildew/pm9.jpg
+488,train,5,powdery mildew,486,Taiwan tomato/Train/powdery mildew/pm90.jpg
+489,train,5,powdery mildew,487,Taiwan tomato/Train/powdery mildew/pm92.jpg
+490,train,5,powdery mildew,488,Taiwan tomato/Train/powdery mildew/pm93.jpg
+491,train,5,powdery mildew,489,Taiwan tomato/Train/powdery mildew/pm94.jpg
+492,train,5,powdery mildew,490,Taiwan tomato/Train/powdery mildew/pm96.jpg
+493,train,5,powdery mildew,491,Taiwan tomato/Train/powdery mildew/pm98.jpg
+494,train,5,powdery mildew,492,Taiwan tomato/Train/powdery mildew/pm99.jpg
+495,test,0,Bacterial spot,493,Taiwan tomato/Test/Bacterial spot/Bs1.JPG
+496,test,0,Bacterial spot,494,Taiwan tomato/Test/Bacterial spot/Bs110.JPG
+497,test,0,Bacterial spot,495,Taiwan tomato/Test/Bacterial spot/Bs19.JPG
+498,test,0,Bacterial spot,496,Taiwan tomato/Test/Bacterial spot/Bs22.JPG
+499,test,0,Bacterial spot,497,Taiwan tomato/Test/Bacterial spot/Bs23.JPG
+500,test,0,Bacterial spot,498,Taiwan tomato/Test/Bacterial spot/Bs30.JPG
+501,test,0,Bacterial spot,499,Taiwan tomato/Test/Bacterial spot/Bs31.JPG
+502,test,0,Bacterial spot,500,Taiwan tomato/Test/Bacterial spot/Bs34.JPG
+503,test,0,Bacterial spot,501,Taiwan tomato/Test/Bacterial spot/Bs4.JPG
+504,test,0,Bacterial spot,502,Taiwan tomato/Test/Bacterial spot/Bs46.JPG
+505,test,0,Bacterial spot,503,Taiwan tomato/Test/Bacterial spot/Bs52.JPG
+506,test,0,Bacterial spot,504,Taiwan tomato/Test/Bacterial spot/Bs58.JPG
+507,test,0,Bacterial spot,505,Taiwan tomato/Test/Bacterial spot/Bs59.JPG
+508,test,0,Bacterial spot,506,Taiwan tomato/Test/Bacterial spot/Bs60.JPG
+509,test,0,Bacterial spot,507,Taiwan tomato/Test/Bacterial spot/Bs61.JPG
+510,test,0,Bacterial spot,508,Taiwan tomato/Test/Bacterial spot/Bs65.JPG
+511,test,0,Bacterial spot,509,Taiwan tomato/Test/Bacterial spot/Bs74.JPG
+512,test,0,Bacterial spot,510,Taiwan tomato/Test/Bacterial spot/Bs86.JPG
+513,test,0,Bacterial spot,511,Taiwan tomato/Test/Bacterial spot/Bs88.JPG
+514,test,0,Bacterial spot,512,Taiwan tomato/Test/Bacterial spot/Bs89.JPG
+515,test,0,Bacterial spot,513,Taiwan tomato/Test/Bacterial spot/Bs92.JPG
+516,test,0,Bacterial spot,514,Taiwan tomato/Test/Bacterial spot/Bs98.JPG
+517,test,1,Black mold,515,Taiwan tomato/Test/Black mold/Blm14.jpg
+518,test,1,Black mold,516,Taiwan tomato/Test/Black mold/Blm15.jpg
+519,test,1,Black mold,517,Taiwan tomato/Test/Black mold/Blm16.jpg
+520,test,1,Black mold,518,Taiwan tomato/Test/Black mold/Blm20.jpg
+521,test,1,Black mold,519,Taiwan tomato/Test/Black mold/Blm23.jpg
+522,test,1,Black mold,520,Taiwan tomato/Test/Black mold/Blm30.JPG
+523,test,1,Black mold,521,Taiwan tomato/Test/Black mold/Blm39.JPG
+524,test,1,Black mold,522,Taiwan tomato/Test/Black mold/Blm4.jpg
+525,test,1,Black mold,523,Taiwan tomato/Test/Black mold/Blm43.JPG
+526,test,1,Black mold,524,Taiwan tomato/Test/Black mold/Blm54.JPG
+527,test,1,Black mold,525,Taiwan tomato/Test/Black mold/Blm58.JPG
+528,test,1,Black mold,526,Taiwan tomato/Test/Black mold/Blm62.JPG
+529,test,1,Black mold,527,Taiwan tomato/Test/Black mold/Blm66.JPG
+530,test,1,Black mold,528,Taiwan tomato/Test/Black mold/Blm67.JPG
+531,test,2,Gray spot,529,Taiwan tomato/Test/Gray spot/Gls10.jpg
+532,test,2,Gray spot,530,Taiwan tomato/Test/Gray spot/Gls13.jpg
+533,test,2,Gray spot,531,Taiwan tomato/Test/Gray spot/Gls14.jpg
+534,test,2,Gray spot,532,Taiwan tomato/Test/Gray spot/Gls26.jpg
+535,test,2,Gray spot,533,Taiwan tomato/Test/Gray spot/Gls29.jpg
+536,test,2,Gray spot,534,Taiwan tomato/Test/Gray spot/Gls30.jpg
+537,test,2,Gray spot,535,Taiwan tomato/Test/Gray spot/Gls31.jpg
+538,test,2,Gray spot,536,Taiwan tomato/Test/Gray spot/Gls34.jpg
+539,test,2,Gray spot,537,Taiwan tomato/Test/Gray spot/Gls4.jpg
+540,test,2,Gray spot,538,Taiwan tomato/Test/Gray spot/Gls41.jpg
+541,test,2,Gray spot,539,Taiwan tomato/Test/Gray spot/Gls48.JPG
+542,test,2,Gray spot,540,Taiwan tomato/Test/Gray spot/Gls55.JPG
+543,test,2,Gray spot,541,Taiwan tomato/Test/Gray spot/Gls57.JPG
+544,test,2,Gray spot,542,Taiwan tomato/Test/Gray spot/Gls64.JPG
+545,test,2,Gray spot,543,Taiwan tomato/Test/Gray spot/Gls67.JPG
+546,test,2,Gray spot,544,Taiwan tomato/Test/Gray spot/Gls83.JPG
+547,test,2,Gray spot,545,Taiwan tomato/Test/Gray spot/Gls84.JPG
+548,test,3,Late blight,546,Taiwan tomato/Test/Late blight/Lb1.JPG
+549,test,3,Late blight,547,Taiwan tomato/Test/Late blight/Lb10.JPG
+550,test,3,Late blight,548,Taiwan tomato/Test/Late blight/Lb11.JPG
+551,test,3,Late blight,549,Taiwan tomato/Test/Late blight/Lb14.JPG
+552,test,3,Late blight,550,Taiwan tomato/Test/Late blight/Lb22.JPG
+553,test,3,Late blight,551,Taiwan tomato/Test/Late blight/Lb27.JPG
+554,test,3,Late blight,552,Taiwan tomato/Test/Late blight/Lb32.JPG
+555,test,3,Late blight,553,Taiwan tomato/Test/Late blight/Lb33.JPG
+556,test,3,Late blight,554,Taiwan tomato/Test/Late blight/Lb34.JPG
+557,test,3,Late blight,555,Taiwan tomato/Test/Late blight/Lb35.JPG
+558,test,3,Late blight,556,Taiwan tomato/Test/Late blight/Lb4.JPG
+559,test,3,Late blight,557,Taiwan tomato/Test/Late blight/Lb48.JPG
+560,test,3,Late blight,558,Taiwan tomato/Test/Late blight/Lb51.JPG
+561,test,3,Late blight,559,Taiwan tomato/Test/Late blight/Lb56.JPG
+562,test,3,Late blight,560,Taiwan tomato/Test/Late blight/Lb74.JPG
+563,test,3,Late blight,561,Taiwan tomato/Test/Late blight/Lb75.JPG
+564,test,3,Late blight,562,Taiwan tomato/Test/Late blight/Lb78.JPG
+565,test,3,Late blight,563,Taiwan tomato/Test/Late blight/Lb83.JPG
+566,test,3,Late blight,564,Taiwan tomato/Test/Late blight/Lb93.JPG
+567,test,3,Late blight,565,Taiwan tomato/Test/Late blight/Lb98.JPG
+568,test,4,health,566,Taiwan tomato/Test/health/h19.jpg
+569,test,4,health,567,Taiwan tomato/Test/health/h27.jpg
+570,test,4,health,568,Taiwan tomato/Test/health/h28.jpg
+571,test,4,health,569,Taiwan tomato/Test/health/h29.jpg
+572,test,4,health,570,Taiwan tomato/Test/health/h3.jpg
+573,test,4,health,571,Taiwan tomato/Test/health/h37.jpg
+574,test,4,health,572,Taiwan tomato/Test/health/h44.jpg
+575,test,4,health,573,Taiwan tomato/Test/health/h49.jpg
+576,test,4,health,574,Taiwan tomato/Test/health/h52.jpg
+577,test,4,health,575,Taiwan tomato/Test/health/h53.jpg
+578,test,4,health,576,Taiwan tomato/Test/health/h54.jpg
+579,test,4,health,577,Taiwan tomato/Test/health/h59.jpg
+580,test,4,health,578,Taiwan tomato/Test/health/h67.jpg
+581,test,4,health,578,Taiwan tomato/Test/health/h68.jpg
+582,test,4,health,579,Taiwan tomato/Test/health/h72.jpg
+583,test,4,health,580,Taiwan tomato/Test/health/h81.jpg
+584,test,4,health,581,Taiwan tomato/Test/health/h84.jpg
+585,test,4,health,582,Taiwan tomato/Test/health/h87.jpg
+586,test,4,health,583,Taiwan tomato/Test/health/h9.jpg
+587,test,4,health,584,Taiwan tomato/Test/health/h91.jpg
+588,test,4,health,585,Taiwan tomato/Test/health/h96.jpg
+589,test,4,health,586,Taiwan tomato/Test/health/h97.jpg
+590,test,5,powdery mildew,587,Taiwan tomato/Test/powdery mildew/pm100.jpg
+591,test,5,powdery mildew,588,Taiwan tomato/Test/powdery mildew/pm104.jpg
+592,test,5,powdery mildew,589,Taiwan tomato/Test/powdery mildew/pm109.jpg
+593,test,5,powdery mildew,590,Taiwan tomato/Test/powdery mildew/pm118.jpg
+594,test,5,powdery mildew,591,Taiwan tomato/Test/powdery mildew/pm12.JPG
+595,test,5,powdery mildew,592,Taiwan tomato/Test/powdery mildew/pm124.jpg
+596,test,5,powdery mildew,593,Taiwan tomato/Test/powdery mildew/pm125.jpg
+597,test,5,powdery mildew,594,Taiwan tomato/Test/powdery mildew/pm126.jpg
+598,test,5,powdery mildew,595,Taiwan tomato/Test/powdery mildew/pm134.jpg
+599,test,5,powdery mildew,596,Taiwan tomato/Test/powdery mildew/pm147.jpg
+600,test,5,powdery mildew,597,Taiwan tomato/Test/powdery mildew/pm148.jpg
+601,test,5,powdery mildew,598,Taiwan tomato/Test/powdery mildew/pm150.jpg
+602,test,5,powdery mildew,599,Taiwan tomato/Test/powdery mildew/pm152.jpg
+603,test,5,powdery mildew,600,Taiwan tomato/Test/powdery mildew/pm155.jpg
+604,test,5,powdery mildew,601,Taiwan tomato/Test/powdery mildew/pm156.JPG
+605,test,5,powdery mildew,602,Taiwan tomato/Test/powdery mildew/pm25.jpg
+606,test,5,powdery mildew,603,Taiwan tomato/Test/powdery mildew/pm32.jpg
+607,test,5,powdery mildew,604,Taiwan tomato/Test/powdery mildew/pm38.jpg
+608,test,5,powdery mildew,605,Taiwan tomato/Test/powdery mildew/pm42.JPG
+609,test,5,powdery mildew,606,Taiwan tomato/Test/powdery mildew/pm43.JPG
+610,test,5,powdery mildew,607,Taiwan tomato/Test/powdery mildew/pm55.jpg
+611,test,5,powdery mildew,608,Taiwan tomato/Test/powdery mildew/pm6.jpg
+612,test,5,powdery mildew,609,Taiwan tomato/Test/powdery mildew/pm64.JPG
+613,test,5,powdery mildew,610,Taiwan tomato/Test/powdery mildew/pm66.JPG
+614,test,5,powdery mildew,611,Taiwan tomato/Test/powdery mildew/pm75.JPG
+615,test,5,powdery mildew,612,Taiwan tomato/Test/powdery mildew/pm8.jpg
+616,test,5,powdery mildew,613,Taiwan tomato/Test/powdery mildew/pm80.JPG
+617,test,5,powdery mildew,614,Taiwan tomato/Test/powdery mildew/pm88.JPG
+618,test,5,powdery mildew,615,Taiwan tomato/Test/powdery mildew/pm89.JPG
+619,test,5,powdery mildew,616,Taiwan tomato/Test/powdery mildew/pm91.jpg
+620,test,5,powdery mildew,617,Taiwan tomato/Test/powdery mildew/pm95.jpg
+621,test,5,powdery mildew,618,Taiwan tomato/Test/powdery mildew/pm97.jpg

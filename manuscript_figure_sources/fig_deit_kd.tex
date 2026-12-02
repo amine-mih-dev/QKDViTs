@@ -1,0 +1,118 @@
+% Figure 3 - DeiT-style distillation into a pretrained DeiT student (standalone TikZ; compile with pdflatex)
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath,amssymb}
+\usetikzlibrary{positioning,fit,arrows.meta,calc,backgrounds}
+
+\definecolor{cblue}{HTML}{2A78D6}
+\definecolor{corange}{HTML}{EB6834}
+\definecolor{caqua}{HTML}{1BAF7A}
+\definecolor{cyellow}{HTML}{EDA100}
+\definecolor{cmag}{HTML}{E87BA4}
+\definecolor{cgreen}{HTML}{008300}
+\definecolor{leaf}{HTML}{6E9F45}
+\definecolor{ink}{HTML}{1F1F1E}
+\definecolor{ink2}{HTML}{5F5E58}
+
+\tikzset{
+  stage/.style={draw=#1, line width=0.8pt, rounded corners=4pt, fill=#1!5, inner sep=6pt},
+  box/.style={draw=#1, line width=0.6pt, rounded corners=2.5pt, fill=#1!16, align=center, font=\footnotesize,
+              text=ink, minimum height=7mm, inner sep=3pt},
+  op/.style={circle, draw=ink2, line width=0.6pt, fill=white, inner sep=0.8pt, font=\footnotesize},
+  tok/.style={draw=#1, fill=#1!35, minimum width=3.4mm, minimum height=3.4mm, inner sep=0, line width=0.5pt},
+  note/.style={align=center, font=\scriptsize, text=ink2},
+  title/.style={font=\small\bfseries, text=ink},
+  arr/.style={-{Stealth[length=2.3mm,width=1.7mm]}, line width=0.8pt, color=ink2},
+  thin/.style={arr, line width=0.5pt},
+}
+
+\begin{document}
+\begin{tikzpicture}
+
+% ================================================================ input image (patch grid)
+\foreach \i in {0,...,3}{\foreach \j in {0,...,3}{
+  \pgfmathsetmacro{\shade}{25+mod(7*\i+11*\j,30)}
+  \fill[leaf!\shade!white] (\i*0.42,0.4+\j*0.42) rectangle ++(0.42,0.42);}}
+\draw[white, line width=0.9pt] (0,0.4) grid[step=0.42] (1.68,2.08);
+\draw[ink2, line width=0.6pt] (0,0.4) rectangle (1.68,2.08);
+\node[note, anchor=north] at (0.84,0.35) {input $224{\times}224$\\$N{=}196$ patches\\of $16{\times}16$ pixels};
+
+% ================================================================ teacher row
+\node[box=cblue, minimum width=36mm, minimum height=9mm] (teach) at (5.4,4.75)
+  {\textbf{CNN teacher} (fine-tuned, frozen)\\[-1pt]{\scriptsize ResNet-101 / VGG-19 / AlexNet}};
+\node[box=cblue, minimum width=26mm] (qt) at (18.1,4.75) {$\mathbf{q}_\tau=\mathrm{softmax}(\mathbf{o}^{t}/\tau)$};
+\draw[arr, color=cblue] (0.84,2.08) |- (teach.west);
+\draw[arr, color=cblue] (teach.east) -- node[above, font=\scriptsize, text=cblue, pos=0.5] {teacher logits $\mathbf{o}^{t}$} (qt.west);
+
+% ================================================================ student
+\node[box=ink2, fill=white, minimum width=17mm, minimum height=10mm] (emb) at (3.35,1.24) {linear patch\\embedding $E$};
+\draw[arr] (1.68,1.24) -- (emb.west);
+
+\node[tok=cmag] (tcls) at (5.1,2.65) {};
+\node[tok=corange] (tdist) at (5.1,2.15) {};
+\node[tok=ink2] (tp1) at (5.1,1.6) {};
+\node[tok=ink2] (tp2) at (5.1,1.15) {};
+\node[font=\footnotesize, text=ink2] at (5.1,0.72) {$\vdots$};
+\node[tok=ink2] (tpn) at (5.1,0.2) {};
+\node[font=\scriptsize, text=cmag, anchor=west] at (5.35,2.65) {[CLS]};
+\node[font=\scriptsize, text=corange, anchor=west] at (5.35,2.15) {[DIST]};
+\node[font=\scriptsize, text=ink2, anchor=west, align=left] at (5.35,0.9) {patch\\tokens};
+\draw[arr] (emb.east) -- (tp2.west);
+\node[note, anchor=north] (pos) at (5.1,-0.05) {+ position embedding};
+
+\node[box=cmag, minimum width=27mm, minimum height=31mm, anchor=west] (enc) at (6.75,1.35)
+  {\textbf{Transformer encoder}\\[3pt]$L{=}12$ blocks\\[4pt]{\scriptsize DeiT-Ti: $D{=}192$, 3 heads}\\[-1pt]{\scriptsize DeiT-S: $D{=}384$, 6 heads}\\[4pt]{\scriptsize initialised from ImageNet}};
+\foreach \t in {tcls,tdist,tp1,tp2,tpn}{\draw[thin] ($(\t.east)+(1.05,0)$) -- (enc.west |- \t);}
+
+\node[box=cmag, minimum width=28mm, anchor=west] (hcls) at (10.45,2.55) {\textbf{class head}\\[-1pt]$\mathbf{o}^{\mathrm{cls}}=W_c\,\mathrm{LN}(\mathbf{z}_{\mathrm{cls}})$};
+\node[box=corange, minimum width=28mm, anchor=west] (hdist) at (10.45,0.55) {\textbf{distillation head}\\[-1pt]$\mathbf{o}^{\mathrm{dist}}=W_d\,\mathrm{LN}(\mathbf{z}_{\mathrm{dist}})$};
+\draw[arr, color=cmag] (enc.east |- hcls) -- node[above, font=\scriptsize] {$\mathbf{z}_{\mathrm{cls}}$} (hcls.west);
+\draw[arr, color=corange] (enc.east |- hdist) -- node[above, font=\scriptsize] {$\mathbf{z}_{\mathrm{dist}}$} (hdist.west);
+
+\begin{scope}[on background layer]
+  \node[stage=cmag, fit=(emb)(tcls)(pos)(enc)(hcls)(hdist), inner xsep=7pt, inner ysep=7pt] (stud) {};
+\end{scope}
+\node[title, anchor=south west] at ($(stud.north west)+(0,0.5mm)$) {Student: ImageNet-pretrained DeiT-Ti / DeiT-S with distillation token};
+
+% ================================================================ losses
+\node[box=caqua, minimum width=13mm] (y) at (15.0,3.75) {label $y$};
+\node[box=cyellow, minimum width=30mm, anchor=west] (lce) at (14.0,2.55)
+  {$\mathcal{L}_{\mathrm{CE}}=\mathrm{CE}\big(\mathbf{o}^{\mathrm{cls}},\,y\big)$};
+\node[box=cyellow, minimum width=47mm, anchor=west] (lkd) at (14.0,0.55)
+  {$\mathcal{L}_{\mathrm{KD}}=\tau^2\,\mathrm{KL}\big(\mathbf{q}_\tau\,\|\,\mathrm{softmax}(\mathbf{o}^{\mathrm{dist}}/\tau)\big)$};
+\draw[arr, color=cmag] (hcls) -- (lce);
+\draw[arr, color=corange] (hdist) -- (lkd);
+\draw[arr, color=caqua!70!black] (y.south) -- (y.south |- lce.north);
+\draw[arr, color=cblue] (qt.south) -- node[right, font=\scriptsize, text=cblue, pos=0.35] {soft targets} (qt.south |- lkd.north);
+
+\node[op] (plus) at (19.55,1.55) {$+$};
+\draw[arr] (lce.east) -| node[pos=0.42, above, font=\scriptsize] {$1-\alpha$} (plus.north);
+\draw[arr] (lkd.east) -| node[pos=0.3, below, font=\scriptsize] {$\alpha$} (plus.south);
+\node[box=cgreen, minimum width=56mm, anchor=north west] (ltot) at (14.0,-0.35)
+  {$\mathcal{L}=(1-\alpha)\,\mathcal{L}_{\mathrm{CE}}+\alpha\,\mathcal{L}_{\mathrm{KD}}$\\[-1pt]{\footnotesize $\tau=1,\ \alpha=0.4$}};
+\draw[arr] (plus.east) -- ++(0.3,0) |- (ltot.east);
+\node[note, anchor=north west, text width=56mm, align=left] at ($(ltot.south west)+(0,-1mm)$)
+  {CE student (no teacher): same architecture, but the distillation head is also trained on $y$, so CE and KD students differ only in the target of that head.};
+
+% ================================================================ inference + block inset
+\node[box=ink2, fill=white, anchor=north west, align=left, minimum width=73mm] (inf) at ($(stud.south west)+(32mm,-3mm)$)
+  {\textbf{Inference:}\; $\hat{y}=\arg\max\,\mathbf{o}^{\mathrm{cls}}$ (class head), then\\ \textbf{post-training dynamic INT8} quantization of all \texttt{nn.Linear} layers};
+
+\begin{scope}[shift={(-0.1,-1.85)}]
+  \node[font=\scriptsize\bfseries, text=ink, anchor=west] at (-0.05,0.5) {one encoder block};
+  \node[box=ink2, fill=white, minimum height=4.8mm, minimum width=6mm, font=\scriptsize] (ln1) at (0.65,0) {LN};
+  \node[box=cmag, minimum height=4.8mm, minimum width=9mm, font=\scriptsize, right=2.2mm of ln1] (msa) {MSA};
+  \node[op, right=2.2mm of msa] (p1) {$+$};
+  \node[box=ink2, fill=white, minimum height=4.8mm, minimum width=6mm, font=\scriptsize, right=2.2mm of p1] (ln2) {LN};
+  \node[box=cmag, minimum height=4.8mm, minimum width=9mm, font=\scriptsize, right=2.2mm of ln2] (ffn) {FFN};
+  \node[op, right=2.2mm of ffn] (p2) {$+$};
+  \draw[thin] (0.05,0) -- (ln1); \draw[thin] (ln1) -- (msa); \draw[thin] (msa) -- (p1); \draw[thin] (p1) -- (ln2);
+  \draw[thin] (ln2) -- (ffn); \draw[thin] (ffn) -- (p2); \draw[thin] (p2) -- ++(0.45,0);
+  \draw[thin] (0.2,0) -- ++(0,-0.4) -| (p1.south);
+  \draw[thin] ($(p1.east)+(0.07,0)$) -- ++(0,-0.4) -| (p2.south);
+\end{scope}
+
+\end{tikzpicture}
+\end{document}
